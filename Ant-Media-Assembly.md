@@ -1,5 +1,5 @@
 Web-based seminar (Webinar) is a presentation, lecture,workshop or seminar that is transmitted over the Web using video streaming services. Key feature of webinar is the ability to share receive and discuss information in real time via video conferencing software. We are glad to present Assembly v1.0.0 Alpha which enables many-to-many video conferences using Ant-Media-Server platform. If you are interested in low latency webinars here is Assembly!
-![](user-images.githubusercontent.com/25819600/43515254-b837556a-958a-11e8-9c5b-88e8a683ee04.png)
+![](https://user-images.githubusercontent.com/25819600/43515481-472dae22-958b-11e8-9694-fb45b558dee5.png)
 How Assembly Works
 	Ant-Media-Server enables video streaming and receiving applications with accuracy and ultra low latency. Assembly uses this abilities of media service to offer webinars with high functionality and low latency.  Differently from traditional video conferencing software, Assembly provides participation modes as publisher or audience. Also application allows user to record webinar.
 
